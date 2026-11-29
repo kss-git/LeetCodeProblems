@@ -1,0 +1,13 @@
+s =sorted(set(arr))
+d ={}
+r =1
+        
+for x in s:
+    d[x] =r
+    r =r+1
+            
+a =[]
+for x in arr:
+  a.append(d[x])
+            
+return a
