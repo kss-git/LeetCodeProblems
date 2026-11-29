@@ -1,0 +1,8 @@
+if "LLL" not in s:
+    a=0
+    for x in s:
+        if x=="A":
+            a=a+1
+    if a<2:
+        return True
+return False
