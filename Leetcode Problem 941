@@ -1,0 +1,19 @@
+try:
+    if arr[0]>=arr[1]:
+        return False
+    else:
+        d=True
+        for x in range(0,len(arr)-1):
+            if arr[x]==arr[x+1]:
+                return False
+            elif d==True:
+                if arr[x]>arr[x+1]:
+                    d=False
+            elif d==False:
+                if arr[x]<arr[x+1]:
+                    return False
+        if d==True:
+            return False
+        return True
+except:
+    return False
