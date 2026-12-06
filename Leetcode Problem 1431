@@ -1,0 +1,8 @@
+c=sorted(candies)
+a=[]
+for x in candies:
+    if x+extraCandies>=c[-1]:
+        a.append(True)
+    else:
+        a.append(False)
+return a
