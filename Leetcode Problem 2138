@@ -1,0 +1,12 @@
+a=""
+c=[]
+for x in range(0,len(s)):
+    a=a+s[x]
+    if len(a)==k:
+        c.append(a)
+        a=""
+if a!="":
+    while len(a)!=k:
+        a=a+fill
+        c.append(a)
+    return c
