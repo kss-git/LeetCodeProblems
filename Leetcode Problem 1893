@@ -1,0 +1,9 @@
+for z in range(left,right+ 1):
+    c =False
+    for s,e in ranges:
+        if s<= z <=e:
+            c= True
+            break
+    if not c:
+        return False
+return True
