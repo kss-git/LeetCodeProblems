@@ -1,0 +1,8 @@
+m=sorted(s)
+n=sorted(t)
+for x in range(0,len(n)):
+    try:
+        if m[x]!=n[x]:
+            return n[x]
+    except:
+        return n[-1]
