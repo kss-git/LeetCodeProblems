@@ -1,0 +1,12 @@
+l =1
+c=0
+        
+for x in s:
+    w =widths[ord(x) - 97]
+    if c+w >100:
+        l=l+1
+        c=w
+    else:
+        c=c+w
+                
+return [l,c]
