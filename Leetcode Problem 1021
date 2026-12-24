@@ -1,0 +1,23 @@
+a=""
+b=""
+c=0
+d=0
+for i in range(len(s)):
+    if s[i]=="(":
+        c=c+1
+        b=b+s[i]
+    elif s[i]==")":
+        d=d+1
+        b=b+s[i]
+    if c==d:
+        for j in range(len(b)):
+            if j==0:
+                continue
+            elif j==len(b)-1:
+                continue
+            else:
+                a=a+b[j]
+        b=""
+        c=0
+        d=0
+return a
