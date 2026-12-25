@@ -1,0 +1,11 @@
+a=set()
+n=0
+for c in s:
+    if c in a:
+        a.remove(c)
+        n=n+2
+    else:
+        a.add(c)
+if a:
+    n=n+1
+return n 
