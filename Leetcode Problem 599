@@ -1,0 +1,12 @@
+m =999999
+r=[]
+for i in range(len(list1)):
+    for j in range(len(list2)):
+        if list1[i] ==list2[j]:
+            s =i+j
+            if s <m:
+                m=s
+                r=[list1[i]]
+            elif s==m:
+                r.append(list1[i])
+return r        
